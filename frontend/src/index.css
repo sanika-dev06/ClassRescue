@@ -1,0 +1,8 @@
+@import "tailwindcss";
+body{background:radial-gradient(ellipse at top right,#2d1259,#0B0618 55%) fixed #0B0618;color:#F8FAFC;font-family:Inter,system-ui,sans-serif;min-height:100vh}
+.card{background:#21103Dcc;border:1px solid #9333EA55;border-radius:16px;padding:20px;box-shadow:0 8px 30px #9333EA22;backdrop-filter:blur(10px);min-width:0;overflow-x:auto}
+.btn{background:linear-gradient(90deg,#7e22ce,#9333EA);border-radius:12px;padding:10px 18px;font-weight:600;cursor:pointer;transition:.2s}.btn:hover{filter:brightness(1.2)}.btn:disabled{opacity:.5}
+.field{background:#160B2B;border:1px solid #9333EA55;border-radius:12px;padding:10px 14px;width:100%}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #9333EA33;white-space:nowrap}th{color:#C4B5FD}
+.muted{color:#C4B5FD}h1,h2{font-weight:700}h1{font-size:2rem}
+.nav{display:flex;gap:12px;padding:10px 14px;border-radius:12px;color:#C4B5FD}.nav.active{background:#9333EA;color:#fff}
